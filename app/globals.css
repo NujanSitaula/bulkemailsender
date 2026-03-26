@@ -128,3 +128,22 @@
     @apply font-sans;
   }
 }
+
+/* --- Tiptap editor polish --- */
+.tiptap {
+  outline: none;
+}
+.tiptap :first-child {
+  margin-top: 0;
+}
+.tiptap p {
+  line-height: 1.6;
+}
+.tiptap ul,
+.tiptap ol {
+  padding-left: 1.25rem;
+}
+.tiptap a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
